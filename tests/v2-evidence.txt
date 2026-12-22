@@ -1,0 +1,59 @@
+=== Version 2 staged candidate validation ===
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
+v24.24.0
+=== Retained Java tests ===
+PASS priority P1/P2/P3
+PASS missing urgency fails safe
+PASS invalid urgency
+PASS security escalation
+PASS offline endpoint
+PASS simulated installation failure
+PASS fixture dashboard counts
+PASS malformed and duplicate rows rejected
+=== Data deterministic generation ===
+Wrote /tmp/SecureDesk-v2-data.js; input warnings=0
+PASS Java output identical
+=== Syntax checks ===
+PASS app syntax
+PASS workspace syntax
+=== Retained Node regressions ===
+PASS Java counts rendered
+PASS health and deployments rendered
+PASS combined filters
+PASS diagnostic timeline
+PASS escalation updates timeline and count
+PASS failed deployment rendered
+PASS reset restores baseline
+PASS relative local assets exist; no remote dependencies
+=== New Node workspace checks ===
+PASS ticket text search
+PASS status filter
+PASS checklist evidence logged
+PASS simulated escalated lifecycle
+PASS resolved lifecycle and metric
+PASS endpoint profile
+PASS deployment preview
+PASS failed dry-run audit
+PASS successful dry-run
+PASS reset clears extension state
+PASS guided demo starts
+PASS guided actions execute
+PASS guided completion exits
+PASS fixture remains unchanged
+PASS theme toggle
+PASS theme restored
+
+=== Protected files ===
+8729d9f57d2aa01c3acd0f3145de0ea8e4b0d8c11289d3a294ce04b876a7b6f5  scripts/Diagnostics.ps1
+533f69a732245ed62d5c20c4610c4e2c70ff7d8c20d8d4b6be051226a1f84de6  scripts/Build.ps1
+2701b7e2ea89200765859e5c17176dfce8407de7c60f1858c4a0283697a2b3be  scripts/Generate.ps1
+c5891d0465816349f1e86a6fdf7c4b0f180913e97f3fdc45360cbb7b20b7ad73  src/Lab.java
+cee2a35ab4c698a8d7ad54d98d94e96f865d2771497b42caeb03313087ffbc9f  fixtures/deployments.tsv
+09b47dfddea0f5f530ea5a611990ba6ddeb7053f71b51f5da5339f5e1e5c96c3  fixtures/tickets.tsv
+a59fe520a9dbcbe3e95eaab3a30bc5e68ecb6495f5e1df4bd76fbdd2f499af00  fixtures/devices.tsv
+754fab083f2e0ddc5c5f15d3143f5ea49bc79f070b2865a02bd30e40bb1d2929  docs/data.js
+PASS PowerShell, Java, fixtures and generated data bytes match reviewed v1
+BLOCKED Chromium launch: installed wrapper reports /usr/lib/chromium/chromium not found (exit 127). No real browser layout or interaction pass claimed.
+NOT RUN PowerShell fixture reproduction for v2 (PowerShell unavailable). Prior v1 Windows evidence preserved.

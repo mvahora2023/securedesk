@@ -10,19 +10,26 @@ An independent, AI-assisted portfolio simulation for entry-level managed IT supp
 | Processing | Java 21 standard library; validation and rule-based classification |
 | Dashboard | Static HTML, CSS and JavaScript; no backend, login or external dependencies |
 | Verification | 17/17 counted automated checks passed in owner-provided Windows output (1 PowerShell + 8 Java + 8 Node.js) |
-| Hosting | GitHub Pages-ready; public deployment is not yet verified |
+| Hosting | Static GitHub Pages |
 
-**Reproducibility:** See [Windows evidence](tests/windows-evidence.txt), [initial local evidence](tests/evidence.txt), and [test scope and limitations](TEST-RESULTS.md). The reported Windows build used Java/javac 21.0.12 and Node.js 24.20.0; it completed with zero input warnings. Local rendering was confirmed by the owner. Full browser interaction, keyboard accessibility and responsive testing are not yet recorded as passed.
+**Reproducibility:** See [Windows evidence](tests/windows-evidence.txt), [initial local evidence](tests/evidence.txt), and [test scope and limitations](TEST-RESULTS.md). The reported Windows build used Java/javac 21.0.12 and Node.js 24.20.0; it completed with zero input warnings. Local rendering was confirmed by the owner. See the separate dashboard verification report for the latest scope and limitations.
 
 ## Try it (no tools required)
 
-Download or clone the full repository (extract it first if using ZIP), then open `docs/index.html` in your browser. It works from local files because the bundled `data.js` is loaded as a normal script (no fetch, login, network or backend). The intended public demo URL is provided by GitHub Pages after deployment; use the repository’s Pages link only after verifying it.
+Download or clone the full repository (extract it first if using ZIP), then open `docs/index.html` in your browser. It works from local files because the bundled `data.js` is loaded as a normal script (no fetch, login, network or backend). [Open the public dashboard](https://mvahora2023.github.io/securedesk/).
 
 1. Filter Aster Works + P1, select SD-101, record diagnostic review and examine the escalation reason.
 2. Select SD-104 (security / P1); escalate to an authorized security lead rather than attempting unauthorized investigation.
 3. Select Boreal Studio / SD-103, see low free space, and compare endpoint health.
 4. Examine DEP-01 preview, DEP-02 synthetic success and DEP-03 synthetic failure. No software is installed.
 5. Reset restores the original snapshot. Browser actions only update in-memory demo state; no data is sent or stored.
+
+## Dashboard features
+
+- Searchable ticket inbox and sidebar workspaces.
+- Troubleshooting checklists, escalation, resolution and session activity.
+- Endpoint profiles, knowledge base and deployment prerequisite dry runs.
+- Guided recruiter scenario and light/dark themes.
 
 ## Architecture
 ```text
@@ -35,7 +42,7 @@ fixtures/ -----> src/Lab.java (validation, priority, health, aggregation)
                    docs/data.js
                          |
                          v
-      docs/index.html + style.css + app.js (browser-only interaction)
+      docs/index.html + style.css + app.js + workspace.js (browser-only interaction)
 
 scripts/Diagnostics.ps1 -LocalReadOnly ---> console only (never fixtures/site)
 ```
@@ -81,3 +88,7 @@ Each UTF-8 TSV file has an exact header (see fixtures), tab-delimited fields, on
 
 ## Limits
 Tiny fixed dataset; illustrative priorities, no real ticketing integration, SLA timers, authentication, persistence, installations, endpoint agents, production logging or actual security investigation. Deployment results are fictional. UI timelines are scenario notes, not observed incident history. Read TEST-RESULTS.md and PUBLISH.md before sharing.
+
+## Dashboard verification
+
+See [dashboard verification](V2-REVIEW.md) and [test transcript](tests/v2-evidence.txt) for the current UI checks and prior Windows verification scope.
