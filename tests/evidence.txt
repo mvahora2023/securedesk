@@ -1,0 +1,39 @@
+=== Actual local test transcript ===
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
+v24.24.0
+Java source-file execution (in-memory compilation, not standalone javac):
+PASS priority P1/P2/P3
+PASS missing urgency fails safe
+PASS invalid urgency
+PASS security escalation
+PASS offline endpoint
+PASS simulated installation failure
+PASS fixture dashboard counts
+PASS malformed and duplicate rows rejected
+Wrote docs/data.js; input warnings=0
+754fab083f2e0ddc5c5f15d3143f5ea49bc79f070b2865a02bd30e40bb1d2929  docs/data.js
+Repeat Java generation and verify byte-identical output:
+Wrote docs/data.js; input warnings=0
+PASS byte-identical Java output
+Node syntax check:
+PASS JS syntax
+PASS Java counts rendered
+PASS health and deployments rendered
+PASS combined filters
+PASS diagnostic timeline
+PASS escalation updates timeline and count
+PASS failed deployment rendered
+PASS reset restores baseline
+PASS relative local assets exist; no remote dependencies
+Artifact SHA-256:
+cee2a35ab4c698a8d7ad54d98d94e96f865d2771497b42caeb03313087ffbc9f  fixtures/deployments.tsv
+a59fe520a9dbcbe3e95eaab3a30bc5e68ecb6495f5e1df4bd76fbdd2f499af00  fixtures/devices.tsv
+09b47dfddea0f5f530ea5a611990ba6ddeb7053f71b51f5da5339f5e1e5c96c3  fixtures/tickets.tsv
+5bfc733e7221c3afe39586b57805f9002381b00e93db9d0000e76ff405f4e79a  docs/app.js
+754fab083f2e0ddc5c5f15d3143f5ea49bc79f070b2865a02bd30e40bb1d2929  docs/data.js
+dead2720bad5eea1b935d86328d4eb77115d907d1bc3f554679e5d60d5a9008e  docs/index.html
+1e29a0558f3df2ff55ee769206311355f1053eeb82e37248fd7e7c9e88f78e66  docs/style.css
+Chromium attempted: BLOCKED — /usr/bin/chromium wrapper failed: /usr/lib/chromium/chromium: not found.
+PowerShell and javac executables absent; Windows generator, diagnostics and javac path not run.

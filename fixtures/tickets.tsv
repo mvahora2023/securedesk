@@ -1,0 +1,8 @@
+id	client	device	subject	impact	urgency	category	status
+SD-101	Aster Works	WS-01	Shared drive unavailable	3	3	Connectivity	Open
+SD-102	Aster Works	WS-02	Print spooler stopped	1	2	Service	Open
+SD-103	Boreal Studio	WS-03	Low disk blocks update	2	2	Storage	Investigating
+SD-104	Boreal Studio	WS-04	Suspicious sign-in reported	1	3	Security	Open
+SD-105	Cedar Lab	WS-05	Request document viewer	1	1	Deployment	Open
+SD-106	Cedar Lab	WS-06	Viewer deployment failed	1	2	Deployment	Investigating
+SD-107	Aster Works	WS-02	Application question	1	1	Help	Resolved

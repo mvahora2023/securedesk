@@ -1,0 +1,4 @@
+id	device	application	mode	status	detail
+DEP-01	WS-05	Demo Viewer	Preview	Preview	Would check prerequisites; no install
+DEP-02	WS-05	Demo Viewer	Simulate	Success	Synthetic prerequisite checks passed; no install
+DEP-03	WS-06	Demo Viewer	Simulate	Failure	Synthetic disk prerequisite failed; no install

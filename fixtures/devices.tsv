@@ -1,0 +1,7 @@
+id	client	online	freeGB	service	errors
+WS-01	Aster Works	No	45	Running	3
+WS-02	Aster Works	Yes	72	Stopped	2
+WS-03	Boreal Studio	Yes	8	Running	1
+WS-04	Boreal Studio	Yes	89	Running	0
+WS-05	Cedar Lab	Yes	120	Running	0
+WS-06	Cedar Lab	Yes	12	Running	4
